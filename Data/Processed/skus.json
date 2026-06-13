@@ -1,0 +1,50 @@
+[
+  {
+    "sku_id": "SKU-BEER-IPA",
+    "name": "West Coast IPA",
+    "category": "beer",
+    "unit": "bbl",
+    "avg_price": 245,
+    "unit_cost": 138
+  },
+  {
+    "sku_id": "SKU-BEER-HAZY",
+    "name": "Hazy IPA",
+    "category": "beer",
+    "unit": "bbl",
+    "avg_price": 268,
+    "unit_cost": 151
+  },
+  {
+    "sku_id": "SKU-BEER-LAGER",
+    "name": "Craft Lager",
+    "category": "beer",
+    "unit": "bbl",
+    "avg_price": 198,
+    "unit_cost": 104
+  },
+  {
+    "sku_id": "SKU-BEER-STOUT",
+    "name": "Oatmeal Stout",
+    "category": "beer",
+    "unit": "bbl",
+    "avg_price": 235,
+    "unit_cost": 132
+  },
+  {
+    "sku_id": "SKU-WINE-CAB",
+    "name": "Estate Cabernet Sauvignon",
+    "category": "wine",
+    "unit": "case",
+    "avg_price": 312,
+    "unit_cost": 172
+  },
+  {
+    "sku_id": "SKU-WINE-PINOT",
+    "name": "Pinot Noir",
+    "category": "wine",
+    "unit": "case",
+    "avg_price": 288,
+    "unit_cost": 158
+  }
+]

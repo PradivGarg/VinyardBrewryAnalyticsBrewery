@@ -1,0 +1,35 @@
+Total Revenue = SUM(sales_orders[revenue])
+
+Total COGS = SUM(sales_orders[cogs])
+
+Gross Margin = [Total Revenue] - [Total COOGS]
+
+Gross Margin % = DIVIDE([Gross Margin], [Total Revenue])
+
+Units Sold = SUM(sales_orders[units_sold])
+
+Forecast Units = Sum(forecasts[Forecast_units])
+
+Production Volume = SUM(production_batches[actual_volume])
+
+Planned Production Volume = SUM(production_batches[planned_volume])
+
+plan Attainment % = DIVIDE([Production Volume], [Planned Production Volume])
+
+Average Batch Yeild % = AVERAGE(production_batches[yeild_pct])
+
+Average Stockout Risk = AVERAGE(inventory_snapshots[stockout_risk])
+
+At Risk Inventory positions = CALCULATE(
+    COUNTROWS(inventory_snapshots),
+    inventory_snapshots[stockout_risk] >= 0.65
+)
+
+Average Tons Per Acre = AVERAGE(yeild_observations[tons_per_acre])
+
+Average Brix = AVERAGE(yeild_observations[brix_at_harvest])
+
+high Priority Recommendations = CALCULATE(
+    COUNTROWS(ai_recommendations), 
+    ai_recommendations[priority] = "high
+)

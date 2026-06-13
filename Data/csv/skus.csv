@@ -1,0 +1,7 @@
+sku_id,name,category,unit,avg_price,unit_cost
+SKU-BEER-IPA,West Coast IPA,beer,bbl,245,138
+SKU-BEER-HAZY,Hazy IPA,beer,bbl,268,151
+SKU-BEER-LAGER,Craft Lager,beer,bbl,198,104
+SKU-BEER-STOUT,Oatmeal Stout,beer,bbl,235,132
+SKU-WINE-CAB,Estate Cabernet Sauvignon,wine,case,312,172
+SKU-WINE-PINOT,Pinot Noir,wine,case,288,158

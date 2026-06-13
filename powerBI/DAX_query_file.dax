@@ -1,0 +1,70 @@
+DEFINE
+    MEASURE 'sales_orders'[Total Revenue] =
+        SUM('sales_orders'[revenue])
+
+    MEASURE 'sales_orders'[Total COGS] =
+        SUM('sales_orders'[cogs])
+
+    MEASURE 'sales_orders'[Gross Margin] =
+        [Total Revenue] - [Total COGS]
+
+    MEASURE 'sales_orders'[Gross Margin %] =
+        DIVIDE([Gross Margin], [Total Revenue])
+
+    MEASURE 'sales_orders'[Units Sold] =
+        SUM('sales_orders'[units_sold])
+
+    MEASURE 'forecasts'[Forecast Units] =
+        SUM('forecasts'[forecast_units])
+
+    MEASURE 'production_batches'[Production Volume] =
+        SUM('production_batches'[actual_volume])
+
+    MEASURE 'production_batches'[Planned Production Volume] =
+        SUM('production_batches'[planned_volume])
+
+    MEASURE 'production_batches'[Plan Attainment %] =
+        DIVIDE([Production Volume], [Planned Production Volume])
+
+    MEASURE 'production_batches'[Average Batch Yield %] =
+        AVERAGE('production_batches'[yield_pct])
+
+    MEASURE 'inventory_snapshots'[Average Stockout Risk] =
+        AVERAGE('inventory_snapshots'[stockout_risk])
+
+    MEASURE 'inventory_snapshots'[At Risk Inventory Positions] =
+        CALCULATE(
+            COUNTROWS('inventory_snapshots'),
+            'inventory_snapshots'[stockout_risk] >= 0.65
+        )
+
+    MEASURE 'yield_observations'[Average Tons Per Acre] =
+        AVERAGE('yield_observations'[tons_per_acre])
+
+    MEASURE 'yield_observations'[Average Brix] =
+        AVERAGE('yield_observations'[brix_at_harvest])
+
+    MEASURE 'ai_recommendations'[High Priority Recommendations] =
+        CALCULATE(
+            COUNTROWS('ai_recommendations'),
+            'ai_recommendations'[priority] = "high"
+        )
+
+EVALUATE
+ROW(
+    "Total Revenue", [Total Revenue],
+    "Total COGS", [Total COGS],
+    "Gross Margin", [Gross Margin],
+    "Gross Margin %", [Gross Margin %],
+    "Units Sold", [Units Sold],
+    "Forecast Units", [Forecast Units],
+    "Production Volume", [Production Volume],
+    "Planned Production Volume", [Planned Production Volume],
+    "Plan Attainment %", [Plan Attainment %],
+    "Average Batch Yield %", [Average Batch Yield %],
+    "Average Stockout Risk", [Average Stockout Risk],
+    "At Risk Inventory Positions", [At Risk Inventory Positions],
+    "Average Tons Per Acre", [Average Tons Per Acre],
+    "Average Brix", [Average Brix],
+    "High Priority Recommendations", [High Priority Recommendations]
+)

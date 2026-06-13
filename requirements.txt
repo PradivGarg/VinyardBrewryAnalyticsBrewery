@@ -1,0 +1,7 @@
+pandas
+numpy
+requests
+pymongo
+python-dotenv
+scikit-learn
+statsmodels

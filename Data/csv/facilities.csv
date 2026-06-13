@@ -1,0 +1,19 @@
+facility_id,source_id,name,type,city,state,country,latitude,longitude,website_url,annual_capacity_bbl
+BR-001,5128df48-79fc-4f0f-8b52-d06be54d0cec,(405) Brewing Co,micro,Norman,Oklahoma,United States,35.25738891,-97.46818222,http://www.405brewing.com,170621
+BR-002,9c5a66c8-cc13-416f-a5d9-0a769c87d318,(512) Brewing Co,micro,Austin,Texas,United States,,,http://www.512brewing.com,32184
+BR-003,34e8c68b-6146-453f-a4b9-1f6cd99a5ada,1 of Us Brewing Company,micro,Mount Pleasant,Wisconsin,United States,42.720108268996,-87.883363502094,https://www.1ofusbrewing.com,9556
+BR-004,6d14b220-8926-4521-8d19-b98a2d6ec3db,10 Barrel Brewing Co,large,Bend,Oregon,United States,44.08683531,-121.281706,http://www.10barrel.com,197393
+BR-005,e2e78bd8-80ff-4a61-a65c-3bfbd9d76ce2,10 Barrel Brewing Co,large,Bend,Oregon,United States,44.0575649,-121.3288021,,75097
+BR-006,e432899b-7f58-455f-9c7b-9a6e2130a1e0,10 Barrel Brewing Co,large,Portland,Oregon,United States,45.5259786,-122.6855056,http://www.10barrel.com,67196
+BR-007,ef970757-fe42-416f-931d-722451f1f59c,10 Barrel Brewing Co,large,San Diego,California,United States,32.714813,-117.129593,http://10barrel.com,61513
+BR-008,9f1852da-c312-42da-9a31-097bac81c4c0,10 Barrel Brewing Co - Bend Pub,large,Bend,Oregon,United States,44.0912109,-121.2809536,,39579
+BR-009,ea4f30c0-bce6-416b-8904-fab4055a7362,10 Barrel Brewing Co - Boise,large,Boise,Idaho,United States,43.618516,-116.202929,http://www.10barrel.com,196061
+BR-010,1988eb86-f0a2-4674-ba04-02454efa0d31,10 Barrel Brewing Co - Denver,large,Denver,Colorado,United States,39.7592508,-104.9853655,,29868
+BR-011,1ecc330f-6275-42a5-b14e-00adbed62752,10 Torr Distilling and Brewing,micro,Reno,Nevada,United States,39.5171702,-119.7732015,http://www.10torr.com,180392
+BR-012,7531dbd8-afc9-4b5b-95bc-7ece7f2c0bf3,10-56 Brewing Company,micro,Knox,Indiana,United States,41.289715,-86.627954,,197161
+BR-013,5ae467af-66dc-4d7f-8839-44228f89b596,101 North Brewing Company,closed,Petaluma,California,United States,38.27029381,-122.665055,http://www.101northbeer.com,236879
+BR-014,4ffda196-dd59-44a5-9eeb-5f7fd4b58f5a,105 West Brewing Co,micro,Castle Rock,Colorado,United States,39.38269495,-104.8667206,http://www.105westbrewing.com,145964
+BR-015,42aa37d5-8384-4ffe-8c81-7c982eff0384,10K Brewing,micro,Anoka,Minnesota,United States,45.19812039,-93.38952559,http://10KBrew.com,25790
+BR-016,232e8f62-9afc-45f5-b4bc-582c26b5c43b,10th District Brewing Company,micro,Abington,Massachusetts,United States,42.10591754,-70.94594149,http://www.10thdistrictbrewing.com,157794
+BR-017,08f78223-24f8-4b71-b381-ea19a5bd82df,11 Below Brewing Company,micro,Houston,Texas,United States,29.9515464,-95.5186591,http://www.11belowbrewing.com,113604
+BR-018,58293321-14ae-49d7-9a7b-08436c9e63a6,1188 Brewing Co,brewpub,John Day,Oregon,United States,44.4146563,-118.9218754,http://www.1188brewing.com,11331
