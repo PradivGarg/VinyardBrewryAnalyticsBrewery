@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+# Jupyter
+.ipynb_checkpoints/
+# Power BI local/autosave artifacts
+*.pbitmp
+*.pbix.tmp
+*.pbix.autosave
+# MongoDB local dumps and logs
+dump/
+*.bson
+*.metadata.json
+mongod.log
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+# Large/generated outputs
+outputs/
+work/
